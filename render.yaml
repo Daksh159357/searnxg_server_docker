@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: searxng
+    env: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: SEARXNG_BASE_URL
+        value: https://<your-app-name>.onrender.com/   # Replace with your actual Render URL
+
